@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production
+client/build/
+dist/
+
+# Private/Local files
+.env
+server/.env
+server/library.db
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
